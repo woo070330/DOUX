@@ -1,0 +1,1084 @@
+
+@charset "UTF-8";
+
+/* 폰트 등록 */
+@font-face {
+    font-family: 'Playwrite';
+    src: url('./fonts/PlaywriteAUSAGuides-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Mynerve';
+    src: url('./fonts/Mynerve-Regular.ttf') format('truetype');
+}
+
+/* 전체 기본 설정 */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* 헤더 */
+header {
+    width: 100%;
+    height: 70px;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 5px solid #f2f2f2;
+    background-color: #F5EBDD;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #c94b1a;
+}
+
+/* 메인 배너 슬라이드 */
+.main-banner {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.main-banner input[type="radio"] {
+    display: none;
+}
+
+.banner-slides {
+    width: 100%;
+    position: relative;
+}
+
+.banner-slide {
+    display: none;
+    width: 100%;
+}
+
+.banner-slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 선택된 배너 표시 */
+#banner1:checked ~ .banner-slides .slide1,
+#banner2:checked ~ .banner-slides .slide2,
+#banner3:checked ~ .banner-slides .slide3 {
+    display: block;
+}
+
+/* 좌우 화살표 */
+.banner-arrows {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    transform: translateY(-50%);
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.arrow-group {
+    display: none;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#banner1:checked ~ .banner-arrows .arrow1,
+#banner2:checked ~ .banner-arrows .arrow2,
+#banner3:checked ~ .banner-arrows .arrow3 {
+    display: flex;
+}
+
+.banner-arrow {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: rgba(255, 252, 245, 0.85);
+    color: #65452D;
+    font-size: 20px;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: 0.3s;
+}
+
+.banner-arrow:hover {
+    background-color: #65452D;
+    color: #ffffff;
+}
+
+/* 하단 페이지 표시 */
+.banner-dots {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.banner-dots label {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: rgba(101, 69, 45, 0.35);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#banner1:checked ~ .banner-dots label:nth-child(1),
+#banner2:checked ~ .banner-dots label:nth-child(2),
+#banner3:checked ~ .banner-dots label:nth-child(3) {
+    background-color: #65452D;
+}
+
+/* 메인 배너 모바일 */
+@media (max-width: 600px) {
+    .banner-arrows {
+        padding: 0 10px;
+    }
+
+    .banner-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .banner-dots {
+        bottom: 10px;
+        gap: 7px;
+    }
+
+    .banner-dots label {
+        width: 7px;
+        height: 7px;
+    }
+}
+
+/* 소개 영역 */
+.intro {
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 48px;
+}
+
+.intro-title {
+    width: 252px;
+    height: 87px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    font-size: 50px;
+    text-align: center;
+    line-height: 1.5;
+    font-family: 'Mynerve', cursive;
+}
+
+.intro-line {
+    width: 252px;
+    height: 15px;
+    margin-top: 24px;
+}
+
+.intro-image {
+    width: 252px;
+    height: 92px;
+    margin-top: 22px;
+}
+
+/* 요리 사진 영역 */
+.food-list {
+    width: 90%;
+    margin: 0 auto 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.food-item {
+    width: 27%;
+    text-align: center;
+}
+
+.food-image {
+    width: 100%;
+    height: 220px;
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.food-name {
+    width: 70%;
+    height: 19px;
+    margin: 10px auto 9px;
+    background-color: #999999;
+}
+
+.food-description {
+    width: 95%;
+    height: 32px;
+    margin: 0 auto;
+    background-color: #999999;
+    font-size: 20px;
+}
+
+/* COOKIE MOMENTS */
+.moments {
+    width: 86%;
+    margin: 0 auto 60px;
+    clear: both;
+}
+
+.moments-heading {
+    margin-bottom: 15px;
+}
+
+.moments-heading h2 {
+    font-size: 23px;
+    margin: 0 0 8px;
+    font-weight: bold;
+}
+
+.moments-heading p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.moments-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.moment-item {
+    min-width: 0;
+    text-align: center;
+}
+
+.moment-image {
+    width: 100%;
+    aspect-ratio: 0.75 / 1;
+    overflow: hidden;
+    background-color: #d9d9d9;
+    position: relative;
+}
+
+.moment-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* 사진 위에 나타나는 어두운 호버 영역 */
+.moment-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 25px;
+    background-color: rgba(45, 30, 20, 0.68);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+/* 호버 영어 제목 */
+.moment-overlay h3 {
+    font-size: 21px;
+    line-height: 1.3;
+    margin: 0 0 18px;
+    color: #ffffff;
+}
+
+/* 호버 설명 문구 */
+.moment-overlay p {
+    font-size: 14px;
+    line-height: 1.9;
+    font-weight: normal;
+    color: #ffffff;
+    margin: 0;
+    word-break: keep-all;
+}
+
+/* 마우스를 올리면 설명 표시 */
+.moment-item:hover .moment-overlay {
+    opacity: 1;
+}
+
+.moment-item:hover .moment-image img {
+    transform: scale(1.04);
+}
+
+/* 사진 아래 기본 제목과 설명 */
+.moment-item > h3 {
+    font-size: 16px;
+    margin: 7px 0 9px;
+    white-space: normal;
+    font-weight: bold;
+}
+
+.moment-item > p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .moments {
+        width: 90%;
+    }
+
+    .moments-list {
+        gap: 12px;
+    }
+
+    .moment-item > h3 {
+        font-size: 12px;
+    }
+
+    .moment-item > p {
+        font-size: 11px;
+    }
+
+    .moment-overlay {
+        padding: 10px;
+    }
+
+    .moment-overlay h3 {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .moment-overlay p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+}
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-page {
+    background-color: #ffffff;
+}
+
+.about-content {
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* OUR STORY 배너 */
+.story-banner {
+    width: 100%;
+    height: 350px;
+    background-color: #d9d9d9;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.story-text {
+    text-align: center;
+    z-index: 1;
+}
+
+.story-text h1 {
+    font-size: 60px;
+    margin: 22px 0 12px;
+    font-weight: bold;
+}
+
+.story-text p {
+    font-size: 20px;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+.story-line {
+    display: block;
+    width: 150px;
+    height: 1px;
+    background-color: #333333;
+    margin: 0 auto;
+}
+
+/* 배너 장식 선 */
+.story-decoration::before,
+.story-decoration::after {
+    content: "";
+    position: absolute;
+    width: 35%;
+    height: 1px;
+    background-color: #999999;
+    top: 25%;
+}
+
+.story-decoration::before {
+    left: 0;
+    transform: rotate(22deg);
+    transform-origin: left;
+}
+
+.story-decoration::after {
+    right: 0;
+    transform: rotate(-22deg);
+    transform-origin: right;
+}
+
+/* ABOUT 소개 영역 */
+.about-intro {
+    width: 90%;
+    margin: 65px auto 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-intro-text {
+    width: 45%;
+}
+
+.about-intro-text h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 0 0 25px;
+}
+
+.about-intro-text p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.about-intro-image {
+    width: 50%;
+    aspect-ratio: 1.6 / 1;
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #777777;
+    font-size: 17px;
+}
+
+.value-image {
+    width: 100%;
+    aspect-ratio: 1.1 / 0.8;
+    overflow: hidden;
+    background-color: #d9d9d9;
+}
+
+.value-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 가치 카드 3개 */
+.values-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7%;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.value-item {
+    background-color: transparent;
+    text-align: center;
+}
+
+.value-image {
+    width: 100%;
+    aspect-ratio: 1.1 / 0.8;
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.value-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.value-info {
+    padding: 16px 5px 20px;
+    background-color: transparent;
+}
+
+.value-info h3 {
+    font-size: 27px;
+    margin: 0 0 10px;
+}
+
+.value-info p {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* 마지막 문구 배너 */
+.about-ending {
+    width: 100%;
+    min-height: 260px;
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ending-text {
+    text-align: center;
+    z-index: 1;
+}
+
+.ending-text h2 {
+    font-family: 'Playwrite', cursive;
+    font-size: 40px;
+    line-height: 1.5;
+    font-weight: normal;
+    margin: 18px 0;
+}
+
+.ending-line {
+    display: block;
+    width: 150px;
+    height: 1px;
+    background-color: #333333;
+    margin: 0 auto;
+}
+
+/* 마지막 배너 장식 선 */
+.about-ending::before,
+.about-ending::after {
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 1px;
+    background-color: #999999;
+    top: 30%;
+}
+
+.about-ending::before {
+    left: 0;
+    transform: rotate(20deg);
+    transform-origin: left;
+}
+
+.about-ending::after {
+    right: 0;
+    transform: rotate(-20deg);
+    transform-origin: right;
+}
+
+/* 태블릿 및 모바일 */
+@media (max-width: 700px) {
+
+    .story-banner {
+        height: 260px;
+    }
+
+    .story-text h1 {
+        font-size: 40px;
+    }
+
+    .story-text p {
+        font-size: 13px;
+    }
+
+    .about-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        margin: 45px auto;
+    }
+
+    .about-intro-text {
+        width: 100%;
+    }
+
+    .about-intro-text h2 {
+        font-size: 32px;
+    }
+
+    .about-intro-text p {
+        font-size: 15px;
+    }
+
+    .about-intro-image {
+        width: 100%;
+    }
+
+    .values-title {
+        gap: 10px;
+    }
+
+    .values-title h2 {
+        font-size: 27px;
+    }
+
+    .values-list {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .value-info h3 {
+        font-size: 16px;
+    }
+
+    .value-info p {
+        font-size: 12px;
+    }
+
+    .ending-text h2 {
+        font-size: 25px;
+    }
+
+    .about-ending {
+        min-height: 200px;
+    }
+}
+
+/* =========================
+   MENU PAGE
+========================= */
+
+.menu-page {
+    background-color: #FFFCF5;
+    color: #65452D;
+}
+
+.menu-content {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.menu-content input[type="radio"] {
+    display: none;
+}
+
+.menu-banner {
+    width: 100%;
+    height: 275px;
+    background-color: #F3E2C2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.menu-banner h1 {
+    font-size: 80px;
+    margin: 0;
+    font-family: 'Mynerve', cursive;
+    color: #65452D;
+}
+
+.menu-banner p {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+    color: #806346;
+}
+
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 35px auto 40px;
+    flex-wrap: wrap;
+}
+
+.menu-categories label {
+    min-width: 88px;
+    padding: 9px 14px;
+    background-color: #F8EBCB;
+    color: #65452D;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-categories label:hover {
+    background-color: #EBD7A8;
+}
+
+#all:checked ~ .menu-categories label[for="all"],
+#original:checked ~ .menu-categories label[for="original"],
+#chocolate:checked ~ .menu-categories label[for="chocolate"],
+#matcha:checked ~ .menu-categories label[for="matcha"],
+#berry:checked ~ .menu-categories label[for="berry"] {
+    background-color: #D5A64D;
+    color: white;
+}
+
+.menu-products {
+    width: 85%;
+    margin: 0 auto 80px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 28px;
+}
+
+.cookie-card {
+    background-color: #F8F0E3;
+    text-align: center;
+    overflow: hidden;
+}
+
+.cookie-photo {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: #F3E2C2;
+}
+
+.cookie-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cookie-info {
+    padding: 18px 10px 22px;
+    background-color: #F8F0E3;
+    color: #65452D;
+}
+
+.cookie-info h2 {
+    font-family: 'Mynerve', cursive;
+    font-weight: normal;
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    color: #65452D;
+}
+
+.cookie-info p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 0 0 10px;
+    color: #806346;
+}
+
+.cookie-info span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #92785E;
+}
+
+/* 카테고리 필터링 */
+#original:checked ~ .menu-products .cookie-card:not(.original),
+#chocolate:checked ~ .menu-products .cookie-card:not(.chocolate),
+#matcha:checked ~ .menu-products .cookie-card:not(.matcha),
+#berry:checked ~ .menu-products .cookie-card:not(.berry) {
+    display: none;
+}
+
+/* MENU 모바일 */
+@media (max-width: 600px) {
+    .menu-banner {
+        height: 200px;
+    }
+
+    .menu-banner h1 {
+        font-size: 42px;
+    }
+
+    .menu-banner p {
+        font-size: 13px;
+    }
+
+    .menu-products {
+        width: 95%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .menu-categories {
+        gap: 6px;
+    }
+
+    .menu-categories label {
+        background-color: #F8EBCB;
+        color: #65452D;
+        padding: 15px 35px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .cookie-photo {
+        height: 120px;
+    }
+}
+
+/* 스크린 리더용 숨김 처리 */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* HOME & ABOUT 배경색 통일 */
+body {
+    background-color: #FFFCF5;
+}
+
+.about-page {
+    background-color: #FFFCF5;
+}
+
+/* ABOUT 페이지 배너 색상 */
+.story-banner,
+.about-ending {
+    background-color: #F3E2C2;
+}
+
+.about-intro-image {
+    overflow: hidden;
+}
+
+.about-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* OUR STORY 매장 이미지 배너 */
+.story-banner {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("./img/cookie-store.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.story-text {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.story-line {
+    background-color: #fff;
+}
+
+.story-decoration {
+    z-index: 1;
+}
+
+.story-banner {
+    background-image: url("./img/about.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* OUR STORY 양쪽 대각선 제거 */
+.story-decoration {
+    display: none !important;
+}
+
+/* ABOUT 페이지 영어 폰트 변경 */
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page .story-text p,
+.about-page .ending-text h2 {
+    font-family: 'Mynerve', cursive;
+}
+
+/* 한글 설명은 기본 폰트 유지 */
+.about-page .value-info p {
+    font-family: Arial, sans-serif;
+}
+
+/* DOUX FOOTER */
+.site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F3E8D9;
+    padding: 65px 7% 25px;
+    margin-top: 80px;
+    color: #65452D;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 55px;
+}
+
+.footer-brand h2 {
+    font-size: 42px;
+    margin: 0 0 15px;
+    font-family: 'Mynerve', cursive;
+}
+
+.footer-slogan {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.footer-description {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #92785E;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-column h3 {
+    font-size: 12px;
+    margin: 5px 0 8px;
+}
+
+.footer-column a {
+    font-size: 13px;
+    color: #92785E;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #B58B55;
+}
+
+.footer-bottom {
+    border-top: 1px solid #CDBBA6;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #92785E;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .footer-content {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 45px 7% 22px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+.logo {
+    width: 130px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: visible;
+}
+.logo img {
+    width: 130px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+}
