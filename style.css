@@ -1,15 +1,14 @@
-
 @charset "UTF-8";
 
 /* 폰트 등록 */
 @font-face {
     font-family: 'Playwrite';
-    src: url('./fonts/PlaywriteAUSAGuides-Regular.ttf') format('truetype');
+    src: url('./PlaywriteAUSAGuides-Regular.ttf') format('truetype');
 }
 
 @font-face {
     font-family: 'Mynerve';
-    src: url('./fonts/Mynerve-Regular.ttf') format('truetype');
+    src: url('./Mynerve-Regular.ttf') format('truetype');
 }
 
 /* 전체 기본 설정 */
@@ -920,15 +919,6 @@ body {
 }
 
 /* OUR STORY 매장 이미지 배너 */
-.story-banner {
-    background-image:
-        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
-        url("./img/cookie-store.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
 .story-text {
     position: relative;
     z-index: 2;
@@ -944,7 +934,7 @@ body {
 }
 
 .story-banner {
-    background-image: url("./img/about.png");
+    background-image: url("./about.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
