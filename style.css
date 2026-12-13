@@ -1,14 +1,15 @@
+
 @charset "UTF-8";
 
 /* 폰트 등록 */
 @font-face {
     font-family: 'Playwrite';
-    src: url('./PlaywriteAUSAGuides-Regular.ttf') format('truetype');
+    src: url('./fonts/PlaywriteAUSAGuides-Regular.ttf') format('truetype');
 }
 
 @font-face {
     font-family: 'Mynerve';
-    src: url('./Mynerve-Regular.ttf') format('truetype');
+    src: url('./fonts/Mynerve-Regular.ttf') format('truetype');
 }
 
 /* 전체 기본 설정 */
@@ -919,6 +920,15 @@ body {
 }
 
 /* OUR STORY 매장 이미지 배너 */
+.story-banner {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("./img/cookie-store.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 .story-text {
     position: relative;
     z-index: 2;
@@ -934,7 +944,7 @@ body {
 }
 
 .story-banner {
-    background-image: url("./about.png");
+    background-image: url("./img/about.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1071,4 +1081,209 @@ body {
     height: 100px;
     object-fit: contain;
     display: block;
+}
+/* COOKIE DETAIL POPUP */
+
+/* 쿠키 카드 클릭 및 호버 효과 */
+.menu-products .cookie-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.menu-products .cookie-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(101, 69, 45, 0.12);
+}
+
+.menu-products .cookie-photo img {
+    transition: transform 0.35s;
+}
+
+.menu-products .cookie-card:hover .cookie-photo img {
+    transform: scale(1.035);
+}
+
+/* 팝업 배경 */
+.cookie-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.cookie-modal:target {
+    display: flex;
+}
+
+/* 어두워지는 배경 */
+.cookie-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(25, 20, 16, 0.55);
+}
+
+/* 팝업 창 */
+.cookie-modal-box {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 390px);
+    max-height: 86vh;
+    overflow-y: auto;
+    background: #fffdf9;
+    border-radius: 18px;
+    padding: 38px 30px 30px;
+    color: #65452D;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+    animation: cookieModalIn 0.25s ease both;
+}
+
+/* 팝업 등장 애니메이션 */
+@keyframes cookieModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 닫기 버튼 */
+.cookie-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+    color: #65452D;
+    text-decoration: none;
+    font-size: 23px;
+    line-height: 1;
+    box-shadow: 0 1px 7px rgba(0, 0, 0, 0.15);
+}
+
+.cookie-modal-close:hover {
+    background: #F3E2C2;
+}
+
+/* 쿠키 이름 */
+.cookie-modal-heading {
+    text-align: center;
+    padding: 0 12px 20px;
+    border-bottom: 1px solid #eee7de;
+}
+
+.cookie-modal-heading h2 {
+    margin: 0 0 5px;
+    font-family: 'Mynerve', cursive;
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.cookie-modal-heading p {
+    margin: 0;
+    font-size: 13px;
+    color: #9a8978;
+}
+
+/* 팝업 속 쿠키 이미지 */
+.cookie-modal-image {
+    width: 100%;
+    height: 285px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 0;
+}
+
+.cookie-modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* 팝업 설명 */
+.cookie-modal-info {
+    padding-top: 4px;
+    font-family: Arial, sans-serif;
+}
+
+.cookie-modal-description {
+    margin: 0 0 20px;
+    color: #8d8175;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* 가격 */
+.cookie-modal-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-top: 1px solid #eee7de;
+    border-bottom: 1px solid #eee7de;
+    margin-bottom: 17px;
+}
+
+.cookie-modal-price span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #a18c77;
+}
+
+.cookie-modal-price strong {
+    font-size: 17px;
+}
+
+/* 성분 정보 */
+.cookie-modal-row {
+    margin-top: 17px;
+}
+
+.cookie-modal-row h3 {
+    margin: 0 0 7px;
+    font-size: 13px;
+}
+
+.cookie-modal-row p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #9a8978;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    .cookie-modal {
+        padding: 16px;
+    }
+
+    .cookie-modal-box {
+        width: min(100%, 360px);
+        max-height: 88vh;
+        padding: 34px 22px 24px;
+    }
+
+    .cookie-modal-image {
+        height: 230px;
+    }
+
+    .cookie-modal-heading h2 {
+        font-size: 23px;
+    }
 }
