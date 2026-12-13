@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -7,235 +6,370 @@
     <title>DOUX - Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body class="menu-page">
 
-    <!-- 헤더 -->
-    <header>
-        <a href="index.html" class="logo">
-    <img src="img/logo.png" alt="DOUX 로고">
-</a>
+<header>
+    <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="DOUX 로고">
+    </a>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="menu.html">MENU</a>
+        <a href="about.html">ABOUT</a>
+    </nav>
+</header>
 
-        <nav>
-            <a href="index.html">HOME</a>
-            <a href="menu.html">MENU</a>
-            <a href="about.html">ABOUT</a>
-        </nav>
-    </header>
+<main class="menu-content">
 
-    <main class="menu-content">
+    <input type="radio" name="cookie-category" id="all" checked>
+    <input type="radio" name="cookie-category" id="original">
+    <input type="radio" name="cookie-category" id="chocolate">
+    <input type="radio" name="cookie-category" id="matcha">
+    <input type="radio" name="cookie-category" id="berry">
 
-        <!-- 카테고리 선택 -->
-        <input type="radio" name="cookie-category" id="all" checked>
-        <input type="radio" name="cookie-category" id="original">
-        <input type="radio" name="cookie-category" id="chocolate">
-        <input type="radio" name="cookie-category" id="matcha">
-        <input type="radio" name="cookie-category" id="berry">
+    <section class="menu-banner">
+        <h1>Our Menu</h1>
+        <p>Explore our daily selection of freshly baked cookies.</p>
+    </section>
 
-        <!-- 메인 배너 -->
-        <section class="menu-banner">
-            <h1>Our Menu</h1>
-            <p>Explore our daily selection of freshly baked cookies.</p>
-        </section>
+    <div class="menu-categories">
+        <label for="all">ALL</label>
+        <label for="original">ORIGINAL</label>
+        <label for="chocolate">CHOCOLATE</label>
+        <label for="matcha">MATCHA</label>
+        <label for="berry">BERRY</label>
+    </div>
 
-        <!-- 카테고리 버튼 -->
-        <div class="menu-categories">
-            <label for="all">ALL</label>
-            <label for="original">ORIGINAL</label>
-            <label for="chocolate">CHOCOLATE</label>
-            <label for="matcha">MATCHA</label>
-            <label for="berry">BERRY</label>
+    <section class="menu-products">
+
+        <!-- ORIGINAL -->
+        <a class="cookie-card original" href="#cookie-detail-1">
+            <div class="cookie-photo"><img src="img/01_classic_butter.png" alt="Classic Butter"></div>
+            <div class="cookie-info">
+                <h2>Classic Butter</h2>
+                <p>클래식 버터 쿠키</p>
+                <span>고소하고 부드러운 버터의 풍미</span>
+            </div>
+        </a>
+
+        <a class="cookie-card original" href="#cookie-detail-2">
+            <div class="cookie-photo"><img src="img/02_vanilla_cookie.png" alt="Vanilla Cookie"></div>
+            <div class="cookie-info">
+                <h2>Vanilla Cookie</h2>
+                <p>바닐라 쿠키</p>
+                <span>은은한 바닐라 향이 가득한 쿠키</span>
+            </div>
+        </a>
+
+        <a class="cookie-card original" href="#cookie-detail-3">
+            <div class="cookie-photo"><img src="img/03_milk_cookie.png" alt="Milk Cookie"></div>
+            <div class="cookie-info">
+                <h2>Milk Cookie</h2>
+                <p>밀크 쿠키</p>
+                <span>우유의 부드러운 맛을 담은 쿠키</span>
+            </div>
+        </a>
+
+        <!-- CHOCOLATE -->
+        <a class="cookie-card chocolate" href="#cookie-detail-4">
+            <div class="cookie-photo"><img src="img/04_chocolate_chip.png" alt="Chocolate Chip"></div>
+            <div class="cookie-info">
+                <h2>Chocolate Chip</h2>
+                <p>초코칩 쿠키</p>
+                <span>진한 초콜릿 칩이 가득한 쿠키</span>
+            </div>
+        </a>
+
+        <a class="cookie-card chocolate" href="#cookie-detail-5">
+            <div class="cookie-photo"><img src="img/05_double_chocolate.png" alt="Double Chocolate"></div>
+            <div class="cookie-info">
+                <h2>Double Chocolate</h2>
+                <p>더블 초콜릿 쿠키</p>
+                <span>두 배로 진한 초콜릿의 달콤함</span>
+            </div>
+        </a>
+
+        <a class="cookie-card chocolate" href="#cookie-detail-6">
+            <div class="cookie-photo"><img src="img/06_brownie_cookie.png" alt="Brownie Cookie"></div>
+            <div class="cookie-info">
+                <h2>Brownie Cookie</h2>
+                <p>브라우니 쿠키</p>
+                <span>꾸덕하고 진한 브라우니 스타일</span>
+            </div>
+        </a>
+
+        <!-- MATCHA -->
+        <a class="cookie-card matcha" href="#cookie-detail-7">
+            <div class="cookie-photo"><img src="img/07_mocha_cookie.png" alt="Mocha Cookie"></div>
+            <div class="cookie-info">
+                <h2>Mocha Cookie</h2>
+                <p>모카 쿠키</p>
+                <span>커피의 풍미가 담긴 쿠키</span>
+            </div>
+        </a>
+
+        <a class="cookie-card matcha" href="#cookie-detail-8">
+            <div class="cookie-photo"><img src="img/08_matcha_white_chip.png" alt="Matcha White Chip"></div>
+            <div class="cookie-info">
+                <h2>Matcha White Chip</h2>
+                <p>말차 화이트칩 쿠키</p>
+                <span>말차와 화이트 초콜릿의 조화</span>
+            </div>
+        </a>
+
+        <a class="cookie-card matcha" href="#cookie-detail-9">
+            <div class="cookie-photo"><img src="img/09_green_tea_cookie.png" alt="Green Tea Cookie"></div>
+            <div class="cookie-info">
+                <h2>Green Tea Cookie</h2>
+                <p>그린티 쿠키</p>
+                <span>향긋한 녹차를 담은 쿠키</span>
+            </div>
+        </a>
+
+        <!-- BERRY -->
+        <a class="cookie-card berry" href="#cookie-detail-10">
+            <div class="cookie-photo"><img src="img/10_strawberry_cookie.png" alt="Strawberry Cookie"></div>
+            <div class="cookie-info">
+                <h2>Strawberry Cookie</h2>
+                <p>딸기 쿠키</p>
+                <span>상큼하고 달콤한 딸기 쿠키</span>
+            </div>
+        </a>
+
+        <a class="cookie-card berry" href="#cookie-detail-11">
+            <div class="cookie-photo"><img src="img/11_blueberry_cookie.png" alt="Blueberry Cookie"></div>
+            <div class="cookie-info">
+                <h2>Blueberry Cookie</h2>
+                <p>블루베리 쿠키</p>
+                <span>새콤달콤한 블루베리의 풍미</span>
+            </div>
+        </a>
+
+        <a class="cookie-card berry" href="#cookie-detail-12">
+            <div class="cookie-photo"><img src="img/12_raspberry_cookie.png" alt="Raspberry Cookie"></div>
+            <div class="cookie-info">
+                <h2>Raspberry Cookie</h2>
+                <p>라즈베리 쿠키</p>
+                <span>상큼한 라즈베리를 담은 쿠키</span>
+            </div>
+        </a>
+
+    </section>
+
+    <!-- 쿠키 상세 팝업 12개 -->
+    <section class="cookie-modal" id="cookie-detail-1">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Classic Butter</h2><p>클래식 버터 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/01_classic_butter.png" alt="Classic Butter"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">고소하고 부드러운 버터의 풍미</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,500원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>버터, 밀가루, 설탕, 달걀, 우유</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
         </div>
+    </section>
 
-        <!-- 쿠키 목록 -->
-        <section class="menu-products">
-
-            <!-- ORIGINAL -->
-            <div class="cookie-card original">
-                <div class="cookie-photo">
-                    <img src="img/01_classic_butter.png" alt="Classic Butter">
-                </div>
-                <div class="cookie-info">
-                    <h2>Classic Butter</h2>
-                    <p>클래식 버터 쿠키</p>
-                    <span>고소하고 부드러운 버터의 풍미</span>
-                </div>
+    <section class="cookie-modal" id="cookie-detail-2">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Vanilla Cookie</h2><p>바닐라 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/02_vanilla_cookie.png" alt="Vanilla Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">은은한 바닐라 향이 가득한 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,500원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 바닐라</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
             </div>
-
-            <div class="cookie-card original">
-                <div class="cookie-photo">
-                    <img src="img/02_vanilla_cookie.png" alt="Vanilla Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Vanilla Cookie</h2>
-                    <p>바닐라 쿠키</p>
-                    <span>은은한 바닐라 향이 가득한 쿠키</span>
-                </div>
-            </div>
-
-            <div class="cookie-card original">
-                <div class="cookie-photo">
-                    <img src="img/03_milk_cookie.png" alt="Milk Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Milk Cookie</h2>
-                    <p>밀크 쿠키</p>
-                    <span>우유의 부드러운 맛을 담은 쿠키</span>
-                </div>
-            </div>
-
-            <!-- CHOCOLATE -->
-            <div class="cookie-card chocolate">
-                <div class="cookie-photo">
-                    <img src="img/04_chocolate_chip.png" alt="Chocolate Chip">
-                </div>
-                <div class="cookie-info">
-                    <h2>Chocolate Chip</h2>
-                    <p>초코칩 쿠키</p>
-                    <span>진한 초콜릿 칩이 가득한 쿠키</span>
-                </div>
-            </div>
-
-            <div class="cookie-card chocolate">
-                <div class="cookie-photo">
-                    <img src="img/05_double_chocolate.png" alt="Double Chocolate">
-                </div>
-                <div class="cookie-info">
-                    <h2>Double Chocolate</h2>
-                    <p>더블 초콜릿 쿠키</p>
-                    <span>두 배로 진한 초콜릿의 달콤함</span>
-                </div>
-            </div>
-
-            <div class="cookie-card chocolate">
-                <div class="cookie-photo">
-                    <img src="img/06_brownie_cookie.png" alt="Brownie Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Brownie Cookie</h2>
-                    <p>브라우니 쿠키</p>
-                    <span>꾸덕하고 진한 브라우니 스타일</span>
-                </div>
-            </div>
-
-            <!-- MATCHA -->
-            <div class="cookie-card matcha">
-                <div class="cookie-photo">
-                    <img src="img/07_mocha_cookie.png" alt="Mocha Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Mocha Cookie</h2>
-                    <p>모카 쿠키</p>
-                    <span>커피의 풍미가 담긴 쿠키</span>
-                </div>
-            </div>
-
-            <div class="cookie-card matcha">
-                <div class="cookie-photo">
-                    <img src="img/08_matcha_white_chip.png" alt="Matcha White Chip">
-                </div>
-                <div class="cookie-info">
-                    <h2>Matcha White Chip</h2>
-                    <p>말차 화이트칩 쿠키</p>
-                    <span>말차와 화이트 초콜릿의 조화</span>
-                </div>
-            </div>
-
-            <div class="cookie-card matcha">
-                <div class="cookie-photo">
-                    <img src="img/09_green_tea_cookie.png" alt="Green Tea Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Green Tea Cookie</h2>
-                    <p>그린티 쿠키</p>
-                    <span>향긋한 녹차를 담은 쿠키</span>
-                </div>
-            </div>
-
-            <!-- BERRY -->
-            <div class="cookie-card berry">
-                <div class="cookie-photo">
-                    <img src="img/10_strawberry_cookie.png" alt="Strawberry Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Strawberry Cookie</h2>
-                    <p>딸기 쿠키</p>
-                    <span>상큼하고 달콤한 딸기 쿠키</span>
-                </div>
-            </div>
-
-            <div class="cookie-card berry">
-                <div class="cookie-photo">
-                    <img src="img/11_blueberry_cookie.png" alt="Blueberry Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Blueberry Cookie</h2>
-                    <p>블루베리 쿠키</p>
-                    <span>새콤달콤한 블루베리의 풍미</span>
-                </div>
-            </div>
-
-            <div class="cookie-card berry">
-                <div class="cookie-photo">
-                    <img src="img/12_raspberry_cookie.png" alt="Raspberry Cookie">
-                </div>
-                <div class="cookie-info">
-                    <h2>Raspberry Cookie</h2>
-                    <p>라즈베리 쿠키</p>
-                    <span>상큼한 라즈베리를 담은 쿠키</span>
-                </div>
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-
-        <div class="footer-content">
-
-            <div class="footer-brand">
-                <h2>DOUX</h2>
-                <p class="footer-slogan">
-                    A LITTLE COOKIE,<br>
-                    A LOT OF HAPPINESS.
-                </p>
-                <p class="footer-description">
-                    달콤한 쿠키로 일상에<br>
-                    작은 행복을 전합니다.
-                </p>
-            </div>
-
-            <div class="footer-column">
-                <h3>EXPLORE</h3>
-                <a href="index.html">Home</a>
-                <a href="menu.html">All Cookies</a>
-                <a href="menu.html">Our Menu</a>
-            </div>
-
-            <div class="footer-column">
-                <h3>COMPANY</h3>
-                <a href="about.html">About Us</a>
-                <a href="about.html">Our Story</a>
-                <a href="about.html">Our Values</a>
-            </div>
-
-            <div class="footer-column">
-                <h3>SUPPORT</h3>
-                <a href="about.html">Contact</a>
-                <a href="#">Instagram</a>
-                <a href="#">FAQ</a>
-            </div>
-
         </div>
+    </section>
 
-        <div class="footer-bottom">
-            <p>© 2026 DOUX. ALL RIGHTS RESERVED.</p>
-            <p>BAKED WITH LOVE ♡</p>
+    <section class="cookie-modal" id="cookie-detail-3">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Milk Cookie</h2><p>밀크 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/03_milk_cookie.png" alt="Milk Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">우유의 부드러운 맛을 담은 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,500원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 우유분말, 달걀</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
         </div>
+    </section>
 
-    </footer>
+    <section class="cookie-modal" id="cookie-detail-4">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Chocolate Chip</h2><p>초코칩 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/04_chocolate_chip.png" alt="Chocolate Chip"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">진한 초콜릿 칩이 가득한 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 초콜릿 칩</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유, 대두</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-5">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Double Chocolate</h2><p>더블 초콜릿 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/05_double_chocolate.png" alt="Double Chocolate"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">두 배로 진한 초콜릿의 달콤함</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 코코아, 설탕, 달걀, 초콜릿</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유, 대두</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-6">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Brownie Cookie</h2><p>브라우니 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/06_brownie_cookie.png" alt="Brownie Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">꾸덕하고 진한 브라우니 스타일</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 코코아, 초콜릿</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유, 대두</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-7">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Mocha Cookie</h2><p>모카 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/07_mocha_cookie.png" alt="Mocha Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">커피의 풍미가 담긴 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 커피분말</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-8">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Matcha White Chip</h2><p>말차 화이트칩 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/08_matcha_white_chip.png" alt="Matcha White Chip"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">말차와 화이트 초콜릿의 조화</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 말차, 화이트 초콜릿</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유, 대두</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-9">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Green Tea Cookie</h2><p>그린티 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/09_green_tea_cookie.png" alt="Green Tea Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">향긋한 녹차를 담은 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 녹차분말</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-10">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Strawberry Cookie</h2><p>딸기 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/10_strawberry_cookie.png" alt="Strawberry Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">상큼하고 달콤한 딸기 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 딸기분말</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-11">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Blueberry Cookie</h2><p>블루베리 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/11_blueberry_cookie.png" alt="Blueberry Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">새콤달콤한 블루베리의 풍미</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 블루베리</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cookie-modal" id="cookie-detail-12">
+        <a class="cookie-modal-backdrop" href="#" aria-label="팝업 닫기"></a>
+        <div class="cookie-modal-box">
+            <a class="cookie-modal-close" href="#" aria-label="닫기">×</a>
+            <div class="cookie-modal-heading"><h2>Raspberry Cookie</h2><p>라즈베리 쿠키</p></div>
+            <div class="cookie-modal-image"><img src="img/12_raspberry_cookie.png" alt="Raspberry Cookie"></div>
+            <div class="cookie-modal-info">
+                <p class="cookie-modal-description">상큼한 라즈베리를 담은 쿠키</p>
+                <div class="cookie-modal-price"><span>PRICE</span><strong>3,800원</strong></div>
+                <div class="cookie-modal-row"><h3>주요 성분</h3><p>밀가루, 버터, 설탕, 달걀, 라즈베리</p></div>
+                <div class="cookie-modal-row"><h3>알레르기 유발 성분</h3><p>밀, 달걀, 우유</p></div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2>DOUX</h2>
+            <p class="footer-slogan">A LITTLE COOKIE,<br>A LOT OF HAPPINESS.</p>
+            <p class="footer-description">달콤한 쿠키로 일상에<br>작은 행복을 전합니다.</p>
+        </div>
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="menu.html">All Cookies</a>
+            <a href="menu.html">Our Menu</a>
+        </div>
+        <div class="footer-column">
+            <h3>COMPANY</h3>
+            <a href="about.html">About Us</a>
+            <a href="about.html">Our Story</a>
+            <a href="about.html">Our Values</a>
+        </div>
+        <div class="footer-column">
+            <h3>SUPPORT</h3>
+            <a href="about.html">Contact</a>
+            <a href="#">Instagram</a>
+            <a href="#">FAQ</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 DOUX. ALL RIGHTS RESERVED.</p>
+        <p>BAKED WITH LOVE ♡</p>
+    </div>
+</footer>
 
 </body>
 </html>
